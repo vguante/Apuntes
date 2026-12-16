@@ -1,2 +1,3 @@
 aprender a trabajar en equipo con ramas en github
 Me gustaria aprender a automatizar pruebas y desplegar aplicaciones en github
+Aporte colaborador: dominar git y github en equipo
